@@ -1,0 +1,51 @@
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+body{
+    background-color: #fff2f8;
+    margin: 0;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#choose-month select{
+    width: 200px;
+    height: 50px;
+    border-radius: 12px;
+    border: 0;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: #ffcfe5;
+    border: 1px solid rgba(89, 7, 47, 0.8);
+}
+
+.card {
+    width: 60%;
+    background-color: #ffcfe5;
+    margin-top: 50px;
+    border-radius: 12px;
+}
+
+#text-container{
+    margin-left:20px;
+}
+
+#text-container h1 {
+    color: #59072f;
+}
+
+#text-container li{
+    color: #59072f;
+    font-size: 1.2rem;
+    font-weight: bold;
+    opacity: 0.5;
+}
+

@@ -1,0 +1,57 @@
+body{
+    background-color: #fff2f8;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+#submit-form{
+    width: 70%;
+    height: 500px;
+    background-color: #ffcfe5;
+    border-radius: 12px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#submit-form input{
+    display: none;
+}
+
+.custom-file-label{
+  display: inline-block;
+  padding: 30px 70px;         /* 버튼 크기 */
+  font-size: 2rem;            /* 글자 크기 */
+  background: rgba(184, 184, 184, 0.5);        /* 버튼 색 */
+  color: #fff;
+  border-radius: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.25s;
+  width: 70%;
+  height: 60%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.custom-file-label:hover {
+  background: #7a1151;
+}
+
+#submit-form button {
+    width: 30%;
+    margin-top: 30px;
+    height: 10%;
+    border: 0;
+    border-radius: 12px;
+    background-color: #59072f;
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+

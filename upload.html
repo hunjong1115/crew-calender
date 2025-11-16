@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="public/styles/calender-header.css">
+    <link rel="stylesheet" href="public/styles/upload-main.css">
+    <script src="public/script/upload.js" defer></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header id="calender-head">
+        <a href="calender.html">
+            <div id="home">
+                <img src="public/images/airplane-icon.png" alt="카타르 비행기">
+                <h1>FLIGHT CREW SCHEDULER</h1>
+            </div>
+        </a>
+
+        <div id="header-info">
+            <a href="calender.html" id="info-home">HOME</a>
+            <a href="" id="upload">UPLOAD</a>
+            <a href="" id="personal">INFORMATION</a>
+        </div>
+    </header>
+    <main>
+        <form action="" id="submit-form">
+            <label for="fileInput" class="custom-file-label">
+                📂 파일 선택
+            </label>
+            <input type="file" id="fileInput">
+            <p id="fileName"></p>
+            <button type="submit">제출</button>
+        </form>
+    </main>
+</body>
+
+</html>

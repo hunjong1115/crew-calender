@@ -1,0 +1,38 @@
+a{
+    text-decoration: none;
+    color: black;
+}
+
+#calender-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+    height: 120px;
+}
+
+#calender-head img {
+    width: 100px;
+    
+}
+
+#home {
+    display: flex;
+    margin-left: 50px;
+    align-items: center;
+    font-weight: bold;
+}
+
+#home h1{
+    font-size: 1.5rem;
+}
+
+#header-info {
+    margin-right: 100px;
+}
+
+#header-info a{
+    margin-left: 40px;
+    font-weight: bold;
+}
